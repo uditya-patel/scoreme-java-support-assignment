@@ -1,0 +1,21 @@
+import static org.junit.jupiter.api.Assertions.*;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import org.junit.jupiter.api.Test;
+
+public class Task1Test {
+
+    @Test
+    void shouldReturnEmptyListWhenAccountsAreEmpty() {
+
+        Task1 service = new Task1();
+
+        List<LoanAccount> result =
+                service.getOverdueLoans(new ArrayList<>());
+
+        assertNotNull(result);
+        assertTrue(result.isEmpty());
+    }
+}
